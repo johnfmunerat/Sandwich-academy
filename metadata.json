@@ -1,0 +1,6 @@
+
+{
+  "name": "Sandwich Master: Academy",
+  "description": "An educational game to learn the exact recipes and assembly order of 15 signature sandwiches. Players must select ingredients in the correct order to achieve a perfect score.",
+  "requestFramePermissions": []
+}
